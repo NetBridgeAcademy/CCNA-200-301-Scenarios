@@ -36,26 +36,28 @@ Each scenario can be opened directly in Cisco Packet Tracer and used for configu
 
 ## Scenarios
 
-| Scenario | Topic              | File                                                 |
-| -------- | ------------------ | ---------------------------------------------------- |
-| 01       | VLAN               | [`VLAN.pkt`](./VLAN.pkt)                             |
-| 02       | Trunking & VLANs   | [`Trunking VLANs.pkt`](./Trunking%20VLANs.pkt)       |
-| 03       | VTP                | [`VTP.pkt`](./VTP.pkt)                               |
-| 04       | DTP                | [`DTP.pkt`](./DTP.pkt)                               |
-| 05       | STP                | [`STP.pkt`](./STP.pkt)                               |
-| 06       | EtherChannel       | [`EtherChannel.pkt`](./EtherChannel.pkt)             |
-| 07       | Inter-VLAN Routing | [`InterVlan Routing.pkt`](./InterVlan%20Routing.pkt) |
-| 08       | Static Routing     | [`Static Routing.pkt`](./Static%20Routing.pkt)       |
-| 09       | OSPF               | [`OSPF.pkt`](./OSPF.pkt)                             |
-| 10       | EIGRP              | [`EIGRP.pkt`](./EIGRP.pkt)                           |
-| 11       | DHCPv4             | [`DHCPv4.pkt`](./DHCPv4.pkt)                         |
-| 12       | NAT                | [`NAT.pkt`](./NAT.pkt)                               |
-| 13       | ACL                | [`ACL.pkt`](./ACL.pkt)                               |
-| 14       | HSRP               | [`HSRP.pkt`](./HSRP.pkt)                             |
-| 15       | IPv6               | [`IPv6.pkt`](./IPv6.pkt)                             |
-| 16       | IPsec over GRE     | [`IPsec over GRE.pkt`](./IPsec%20over%20GRE.pkt)     |
-| 17       | CDP                | [`CDP.pkt`](./CDP.pkt)                               |
-| 18       | Wireless           | [`Wireless.pkt`](./Wireless.pkt)                     |
+The following table provides access to all Packet Tracer scenarios, along with a visual preview of each network topology.
+
+| No. | Scenario | Packet Tracer File | Topology Preview |
+| --- | --- | --- | --- |
+| 01 | VLAN | [VLAN.pkt](./VLAN.pkt) | <img src="./VLAN.png" width="300"> |
+| 02 | Trunking & VLANs | [Trunking VLANs.pkt](./Trunking%20VLANs.pkt) | <img src="./Trunking%20VLANs.png" width="300"> |
+| 03 | VTP | [VTP.pkt](./VTP.pkt) | <img src="./VTP.png" width="300"> |
+| 04 | DTP | [DTP.pkt](./DTP.pkt) | <img src="./DTP.png" width="300"> |
+| 05 | STP | [STP.pkt](./STP.pkt) | <img src="./STP.png" width="300"> |
+| 06 | EtherChannel | [EtherChannel.pkt](./EtherChannel.pkt) | <img src="./EtherChannel.png" width="300"> |
+| 07 | Inter-VLAN Routing | [InterVlan Routing.pkt](./InterVlan%20Routing.pkt) | <img src="./InterVlan%20Routing.png" width="300"> |
+| 08 | Static Routing | [Static Routing.pkt](./Static%20Routing.pkt) | <img src="./Static%20Routing.png" width="300"> |
+| 09 | OSPF | [OSPF.pkt](./OSPF.pkt) | <img src="./OSPF.png" width="300"> |
+| 10 | EIGRP | [EIGRP.pkt](./EIGRP.pkt) | <img src="./EIGRP.png" width="300"> |
+| 11 | DHCPv4 | [DHCPv4.pkt](./DHCPv4.pkt) | <img src="./DHCPv4.png" width="300"> |
+| 12 | NAT | [NAT.pkt](./NAT.pkt) | <img src="./NAT.png" width="300"> |
+| 13 | ACL | [ACL.pkt](./ACL.pkt) | <img src="./ACL.png" width="300"> |
+| 14 | HSRP | [HSRP.pkt](./HSRP.pkt) | <img src="./HSRP.png" width="300"> |
+| 15 | IPv6 | [IPv6.pkt](./IPv6.pkt) | <img src="./IPv6.png" width="300"> |
+| 16 | IPsec over GRE | [IPsec over GRE.pkt](./IPsec%20over%20GRE.pkt) | <img src="./IPsec%20over%20GRE.png" width="300"> |
+| 17 | CDP | [CDP.pkt](./CDP.pkt) | <img src="./CDP.png" width="300"> |
+| 18 | Wireless | [Wireless.pkt](./Wireless.pkt) | <img src="./Wireless.png" width="300"> |
 
 ---
 
@@ -156,19 +158,19 @@ A practical workflow is:
 
 ```text
 1. Read the scenario
-        ↓
+       ↓
 2. Analyze the topology
-        ↓
+       ↓
 3. Identify requirements
-        ↓
+       ↓
 4. Create an addressing plan
-        ↓
+       ↓
 5. Configure devices
-        ↓
+       ↓
 6. Verify configuration
-        ↓
+       ↓
 7. Test end-to-end connectivity
-        ↓
+       ↓
 8. Troubleshoot any issues
 ```
 
@@ -237,23 +239,41 @@ The scenarios are **practice material** and are not intended to replace official
 CCNA-200-301-Scenarios/
 │
 ├── ACL.pkt
+├── ACL.png
 ├── CDP.pkt
+├── CDP.png
 ├── DHCPv4.pkt
+├── DHCPv4.png
 ├── DTP.pkt
+├── DTP.png
 ├── EIGRP.pkt
+├── EIGRP.png
 ├── EtherChannel.pkt
+├── EtherChannel.png
 ├── HSRP.pkt
+├── HSRP.png
 ├── IPsec over GRE.pkt
+├── IPsec over GRE.png
 ├── IPv6.pkt
+├── IPv6.png
 ├── InterVlan Routing.pkt
+├── InterVlan Routing.png
 ├── NAT.pkt
+├── NAT.png
 ├── OSPF.pkt
+├── OSPF.png
 ├── STP.pkt
+├── STP.png
 ├── Static Routing.pkt
+├── Static Routing.png
 ├── Trunking VLANs.pkt
+├── Trunking VLANs.png
 ├── VLAN.pkt
+├── VLAN.png
 ├── VTP.pkt
+├── VTP.png
 ├── Wireless.pkt
+├── Wireless.png
 └── README.md
 ```
 
@@ -269,7 +289,7 @@ This repository is an independent collection of networking practice scenarios cr
 
 ## Maintainer
 
-**NetBridge Academy**
+**NetBridgeAcademy**
 
 Networking and cybersecurity learning resources focused on practical, hands-on technical training.
 
